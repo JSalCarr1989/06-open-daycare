@@ -114,21 +114,21 @@ Convenciones de presentación:
 
 ## Acceptance criteria
 
-- [ ] `/` renderiza el feed sin errores en consola.
-- [ ] A 1440px de ancho el sidebar mide 248px y es sticky a altura completa.
-- [ ] Por debajo de 1024px el sidebar no se muestra y el contenido ocupa el ancho disponible sin scroll horizontal.
-- [ ] El encabezado muestra exactamente `GUARDERÍA · SALA SOLES`, `Buenas, Caro` y `12 niños · martes 17 jun`.
-- [ ] Existen exactamente 3 publicaciones con badges `LOGRO`, `ACTIVIDAD` y `ANUNCIO`.
-- [ ] El HTML visible nunca muestra `achievement`, `activity` ni `announcement` como texto; solo las etiquetas en español.
-- [ ] Tipos, variables, props y funciones usan nombres en inglés; el español queda limitado a copys, `alt`/`aria-label` y datos de ejemplo.
-- [ ] Los contadores son 3/1, 5/2 y 8/0 en likes/comentarios respectivamente.
-- [ ] La publicación de actividad muestra el placeholder `Foto · pintando con témperas`.
-- [ ] El fondo de la app es `#F6ECDF`, las tarjetas `#FFFDF9` y los bordes `#ECE0D0`.
-- [ ] Títulos y nombres usan Fredoka; el resto del texto usa Nunito.
-- [ ] Los enlaces del sidebar y del composer tienen `href="#"` y no navegan.
-- [ ] No hay componentes con `"use client"` ni estado de React.
-- [ ] No se hacen requests a `fonts.googleapis.com` en runtime.
-- [ ] `npm run lint`, `npx tsc --noEmit` y `npm run build` terminan sin errores.
+- [x] `/` renderiza el feed sin errores en consola.
+- [x] A 1440px de ancho el sidebar mide 248px y es sticky a altura completa.
+- [x] Por debajo de 1024px el sidebar no se muestra y el contenido ocupa el ancho disponible sin scroll horizontal.
+- [x] El encabezado muestra exactamente `GUARDERÍA · SALA SOLES`, `Buenas, Caro` y `12 niños · martes 17 jun`.
+- [x] Existen exactamente 3 publicaciones con badges `LOGRO`, `ACTIVIDAD` y `ANUNCIO`.
+- [x] El HTML visible nunca muestra `achievement`, `activity` ni `announcement` como texto; solo las etiquetas en español.
+- [x] Tipos, variables, props y funciones usan nombres en inglés; el español queda limitado a copys, `alt`/`aria-label` y datos de ejemplo.
+- [x] Los contadores son 3/1, 5/2 y 8/0 en likes/comentarios respectivamente.
+- [x] La publicación de actividad muestra el placeholder `Foto · pintando con témperas`.
+- [x] El fondo de la app es `#F6ECDF`, las tarjetas `#FFFDF9` y los bordes `#ECE0D0`.
+- [x] Títulos y nombres usan Fredoka; el resto del texto usa Nunito.
+- [x] Los enlaces del sidebar y del composer tienen `href="#"` y no navegan.
+- [x] No hay componentes con `"use client"` ni estado de React.
+- [x] No se hacen requests a `fonts.googleapis.com` en runtime.
+- [x] `npm run lint`, `npx tsc --noEmit` y `npm run build` terminan sin errores.
 
 ## Decisions
 
