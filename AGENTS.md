@@ -57,7 +57,9 @@ Version-matched docs are bundled in `node_modules/next/dist/docs/`. Read the rel
 
 - Tailwind v4 runs through the `@tailwindcss/turbopack` loader declared in `next.config.ts` (`turbopack.rules`), not `@tailwindcss/postcss`. Keep `@import "tailwindcss"` and add design tokens in `app/globals.css` via `@theme`.
 - Context7 and Playwright MCP are configured in `opencode.json`; use Context7 for current library/API docs. Put all Playwright screenshots and logs in `.playwright-mcp/` (gitignored).
-- `.agents/skills/spec` and `spec-impl` are opt-in spec-driven skills (`disable-model-invocation`). Use them only when the user asks; specs go in `specs/` (not created yet) and are written in the request's language. `spec-impl` creates a branch per spec by default.
+- `.agents/skills/spec` and `spec-impl` are opt-in spec-driven skills (`disable-model-invocation`). Use them only when the user asks; specs go in `specs/` and are written in the request's language. `spec-impl` creates a branch per spec by default.
+- `.opencode/agents/spec-verifier.md` defines the `spec-verifier` agent (`mode: all`). It verifies and fixes spec acceptance criteria using code evidence, Context7, and Playwright; it only updates the spec's acceptance checkboxes and must not perform Git mutations.
+- `/spec-verifier NN-slug`, defined in `.opencode/commands/spec-verifier.md`, runs that agent against a spec after implementation. It accepts the spec number, slug, or path and stores visual evidence in `.playwright-mcp/`.
 
 
 ## Reglas de código
